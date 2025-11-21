@@ -1,0 +1,5 @@
+{
+  "name": "Fleetedge Merchant Inventory",
+  "description": "A React-based sales inventory management system with complex stop-sales logic and validation.",
+  "requestFramePermissions": []
+}
